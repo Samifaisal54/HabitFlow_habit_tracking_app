@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "635784783743",
+    "firebase_url": "https://habitflow-4956a-default-rtdb.firebaseio.com",
+    "project_id": "habitflow-4956a",
+    "storage_bucket": "habitflow-4956a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635784783743:android:0f23985eb9c4d743669c4a",
+        "android_client_info": {
+          "package_name": "com.example.habitflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV-rcvVlOmyjfKJ4kzLdTY6reuZYB1VeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
